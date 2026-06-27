@@ -1,0 +1,7 @@
+{
+  "labels": [
+    "db_search",
+    "doc_search"
+  ],
+  "normalize_embeddings": false
+}
